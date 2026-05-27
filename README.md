@@ -1,6 +1,6 @@
 ### Davide Garolini
 
-Statistical Engineer at [Roche](https://www.roche.com/) (Basel, Switzerland). I build R packages and infrastructure for clinical trial reporting and regulatory submissions.
+Statistical Engineer at [Capgemini](https://www.capgemini.com/ch-en/) for [Roche](https://www.roche.com/) (external) (Basel, Switzerland). I build R packages and infrastructure for clinical trial reporting and regulatory submissions.
 
 M.Phys. in Biophysics, Ph.D. in Computational Neuroscience (University of Turin). 10+ years of R development, from bioinformatics to pharma.
 
