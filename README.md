@@ -6,8 +6,6 @@
 
 Statistical Engineer at [Roche](https://www.roche.com/) (via [Capgemini](https://www.capgemini.com/)) in Basel, Switzerland. I build R packages for clinical trial reporting and regulatory submissions.
 
-Core contributor to [rtables](https://github.com/insightsengineering/rtables), [tern](https://github.com/insightsengineering/tern), [formatters](https://github.com/insightsengineering/formatters), [crane](https://github.com/insightsengineering/crane), and contributor to [gtsummary](https://github.com/ddsjoberg/gtsummary) and [cards](https://github.com/insightsengineering/cards). Ph.D. in Computational Neuroscience, University of Turin.
+Core contributor to [rtables](https://github.com/insightsengineering/rtables), [tern](https://github.com/insightsengineering/tern), [formatters](https://github.com/insightsengineering/formatters), [crane](https://github.com/insightsengineering/crane), and contributor to [gtsummary](https://github.com/ddsjoberg/gtsummary) and [cards](https://github.com/insightsengineering/cards). Ph.D. in Computational Neuroscience, University of Zurich.
 
-<!-- Uncomment when the website is live:
-🌐 [melkiades.github.io](https://melkiades.github.io) — talks, packages, publications, and blog.
--->
+🌐 [melkiades.github.io](https://melkiades.github.io) — talks, projects, publications, and blog.
